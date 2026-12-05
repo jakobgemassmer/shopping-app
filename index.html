@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://imveeijdkunumxcuqlfj.supabase.co wss://imveeijdkunumxcuqlfj.supabase.co; img-src 'self' data:; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f3f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1411" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Trolley Captain">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<title>Trolley Captain</title>
+</head>
+<body>
+<header><div><h1>Trolley Captain</h1><div id="sub"></div></div><div class="hb"><button class="gear" id="shr" aria-label="Liste teilen"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.6M8.2 13.2l7.6 4.6"/></svg></button><button class="gear" id="gear" aria-label="Geschäfte und Gänge einstellen"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></button></div></header>
+<div class="pr"><div id="prog"></div></div>
+<nav id="tabs"></nav>
+<div id="ib" hidden><span id="ibt"></span><button id="ibi" hidden>Installieren</button><button id="ibx" aria-label="Hinweis schließen"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<main id="list"></main>
+<div class="bar"><div id="tg" class="tg"></div><div id="sg" class="sg"></div><div class="ir"><input id="in" placeholder="Produkt hinzufügen…" enterkeyhint="done" autocapitalize="sentences" autocomplete="off"><button id="add" aria-label="Hinzufügen"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div>
+<section id="start"><div class="hero"><svg class="ic big" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.7a1.5 1.5 0 0 0 1.5-1.1L21 7H6"/></svg><h2>Trolley Captain</h2><p>Eine gemeinsame Einkaufsliste ohne Konto. Die Einträge werden auf deinem Gerät verschlüsselt, bevor sie gespeichert werden.</p></div><button class="fin" id="mk">Neue Liste erstellen</button><details id="paste"><summary>Liste von einem anderen Gerät öffnen</summary><p class="hint">Kopiere in Safari den Link der Liste und füge ihn hier ein.</p><input class="fi" id="lk" placeholder="Listen-Link einfügen" autocapitalize="off" autocomplete="off" spellcheck="false"><button class="add2" id="jn">Liste öffnen</button></details></section>
+<div id="ov"></div>
+<div id="sh"></div>
+<div id="ts"></div>
+<script src="app.js"></script>
+</body>
+</html>
