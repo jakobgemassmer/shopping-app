@@ -157,19 +157,12 @@ body.ios.app #paste{display:block}
 #paste summary::-webkit-details-marker{display:none}
 #paste[open] summary{margin-bottom:8px}
 
-/* Geschäfte: farbiges Kürzel */
-.bd{display:inline-flex;align-items:center;justify-content:center;flex:none;color:#fff;font-size:.72em;font-weight:750;width:1.8em;height:1.8em;border-radius:.45em;margin-right:.45em;vertical-align:.05em}
-.bd.c0{background:#2f6f8f}.bd.c1{background:#8a4f9e}.bd.c2{background:#b5532d}.bd.c3{background:#2e7d5b}.bd.c4{background:#9a6b16}.bd.c5{background:#5a5fb0}
 .tab,.tg button,.chip{display:inline-flex;align-items:center}
-h4 .bd{font-size:.6em}
-.arl{flex:none;display:flex;align-items:center;justify-content:center;width:36px}
-.arl .bd{margin:0;width:28px;height:28px;border-radius:8px;font-size:.9rem}
 .nsb{margin-top:6px}
 .nsb .chips{margin:4px 0 6px}
 .sc{min-height:44px}
 /* Nachfrage nach dem Gang */
 .skip{display:block;width:100%;min-height:48px;border:0;background:none;color:var(--mut);font:inherit;font-weight:600;margin-top:4px}
-#sh .hint .bd{margin-right:.35em}
 /* Emoji-Auswahl für Gänge */
 .ar button.em{width:52px;font-size:1.35rem;background:var(--raise)}
 .ar button.em.on{background:var(--acc2);box-shadow:0 0 0 2px var(--acc)}
@@ -181,4 +174,3 @@ h4 .bd{font-size:.6em}
 
 /* Erste Frage einer neuen Liste */
 .obg{margin:14px 2px 8px;color:var(--mut);font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
-.chip.on .bd{box-shadow:0 0 0 2px var(--card)}

@@ -6,10 +6,10 @@ Eine gemeinsame Einkaufsliste fürs Handy. Produkte eintragen, im Geschäft abha
 
 ## Funktionen
 
-- Eine Liste für mehrere Geschäfte
+- Eine Liste mit mehreren Geschäften
 - Sortierung nach Gängen, pro Geschäft einstellbar
 - Geschäfte, Gänge (inklusive Emoji) und die Zuordnung von Produkten zu Gängen lassen sich selbst anpassen
-- Funktioniert auch ohne Internet und gleicht später ab
+- Funktioniert auch ohne Netz und gleicht später ab
 - Als App installierbar (Android: Installieren-Knopf, iPhone: Teilen > Zum Home-Bildschirm)
 
 ## Geräte koppeln

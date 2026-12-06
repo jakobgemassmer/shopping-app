@@ -1,5 +1,5 @@
 const C="trolley-captain";
-const F=["./","index.html","app.js","style.css","manifest.webmanifest","icon-192.png","icon-512.png"];
+const F=["./","index.html","app.js","style.css","manifest.webmanifest","icons/favicon.svg","icons/favicon.png","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-192.png","icons/icon-maskable-512.png"];
 self.addEventListener("install",e=>{
   e.waitUntil(caches.open(C)
     .then(c=>Promise.all(F.map(u=>fetch(new Request(u,{cache:"reload"})).then(r=>{if(r.ok)return c.put(u,r)}))))
